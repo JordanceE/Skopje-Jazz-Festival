@@ -338,8 +338,7 @@
               "RelativeToolTip": "Movies.web\\Views\\Profile\\Index.cshtml",
               "ViewState": "AgIAAEEAAAAAAAAAAAAcwF4AAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-30T13:31:13.575Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T13:31:13.575Z"
             },
             {
               "$type": "Document",
@@ -351,8 +350,7 @@
               "RelativeToolTip": "Movies.web\\Controllers\\ProfileController.cs",
               "ViewState": "AgIAABsAAAAAAAAAAAAYwEIAAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T13:29:57.884Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T13:29:57.884Z"
             },
             {
               "$type": "Document",
@@ -364,8 +362,7 @@
               "RelativeToolTip": "Movies.web\\Views\\Movies\\Index.cshtml",
               "ViewState": "AgIAABsAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-30T11:24:14.549Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T11:24:14.549Z"
             },
             {
               "$type": "Document",
@@ -377,8 +374,7 @@
               "RelativeToolTip": "Movies.web\\ViewModels\\MoviesIndexVm.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T11:13:28.6Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T11:13:28.6Z"
             },
             {
               "$type": "Document",
@@ -390,8 +386,7 @@
               "RelativeToolTip": "Movies.web\\ViewModels\\MovieReviewVm.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T11:21:15.505Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T11:21:15.505Z"
             },
             {
               "$type": "Document",
@@ -401,7 +396,7 @@
               "RelativeDocumentMoniker": "Movies.web\\Program.cs",
               "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movie \u0026 Watchlist Platform\\Movies.web\\Program.cs",
               "RelativeToolTip": "Movies.web\\Program.cs",
-              "ViewState": "AgIAAC4AAAAAAAAAAAAUwFUAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-29T16:36:42.968Z",
               "EditorCaption": ""
@@ -416,8 +411,7 @@
               "RelativeToolTip": "Movies.web\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-01-29T16:44:54.565Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-29T16:44:54.565Z"
             },
             {
               "$type": "Document",
@@ -429,8 +423,7 @@
               "RelativeToolTip": "Movies.web\\Controllers\\MoviesController.cs",
               "ViewState": "AgIAAK0AAAAAAAAAAAAnwHUAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T11:16:34.936Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T11:16:34.936Z"
             },
             {
               "$type": "Document",
@@ -442,8 +435,7 @@
               "RelativeToolTip": "Movies.web\\Views\\Movies\\Edit.cshtml",
               "ViewState": "AgIAAAIAAAAAAAAAAAAMwBcAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-30T11:25:37.852Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T11:25:37.852Z"
             },
             {
               "$type": "Document",
@@ -455,8 +447,7 @@
               "RelativeToolTip": "Movies.web\\Views\\Shared\\_LoginPartial.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-30T11:57:50.209Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T11:57:50.209Z"
             },
             {
               "$type": "Document",
@@ -468,8 +459,7 @@
               "RelativeToolTip": "Movies.web\\Views\\Movies\\EditReview.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-30T11:29:54.385Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T11:29:54.385Z"
             },
             {
               "$type": "Document",
@@ -481,8 +471,7 @@
               "RelativeToolTip": "Movies.web\\ViewModels\\ProfileVm.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T13:30:44.72Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T13:30:44.72Z"
             },
             {
               "$type": "Document",
@@ -494,8 +483,7 @@
               "RelativeToolTip": "Service\\Implementation\\FavoriteService.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAADUAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T10:39:16.379Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T10:39:16.379Z"
             },
             {
               "$type": "Document",
@@ -507,8 +495,7 @@
               "RelativeToolTip": "Service\\Implementation\\WatchListService.cs",
               "ViewState": "AgIAADAAAAAAAAAAAAAgwE8AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T10:39:38.013Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T10:39:38.013Z"
             },
             {
               "$type": "Document",
@@ -520,8 +507,7 @@
               "RelativeToolTip": "Service\\Interface\\IFavoriteService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T10:30:29.73Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T10:30:29.73Z"
             },
             {
               "$type": "Document",
@@ -533,8 +519,7 @@
               "RelativeToolTip": "Service\\Interface\\IReviewService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T10:30:06.341Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T10:30:06.341Z"
             },
             {
               "$type": "Document",
@@ -546,8 +531,7 @@
               "RelativeToolTip": "Service\\Interface\\IWatchListService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T10:30:43.629Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T10:30:43.629Z"
             },
             {
               "$type": "Document",
@@ -559,8 +543,7 @@
               "RelativeToolTip": "Movies.web\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml.cs",
               "ViewState": "AgIAABQAAAAAAAAAAAAAwA0AAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T12:26:57.304Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T12:26:57.304Z"
             },
             {
               "$type": "Document",
@@ -572,8 +555,7 @@
               "RelativeToolTip": "Movies.web\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
               "ViewState": "AgIAACQAAAAAAAAAAAAYwBAAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T12:26:16.092Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T12:26:16.092Z"
             },
             {
               "$type": "Document",
@@ -585,8 +567,7 @@
               "RelativeToolTip": "Movies.web\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
               "ViewState": "AgIAAIUAAAAAAAAAAAAcwKkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T12:24:55.273Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T12:24:55.273Z"
             },
             {
               "$type": "Document",
@@ -598,8 +579,7 @@
               "RelativeToolTip": "Movies.web\\Views\\Movies\\Details.cshtml",
               "ViewState": "AgIAAG0AAAAAAAAAAAAowHwAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-30T11:24:50.269Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T11:24:50.269Z"
             },
             {
               "$type": "Document",
@@ -611,8 +591,7 @@
               "RelativeToolTip": "Movies.web\\Views\\Shared\\_Layout.cshtml",
               "ViewState": "AgIAAC0AAAAAAAAAAAAAADYAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-30T12:01:38.222Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T12:01:38.222Z"
             },
             {
               "$type": "Document",
@@ -624,8 +603,7 @@
               "RelativeToolTip": "Movies.web\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-30T12:47:01.751Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T12:47:01.751Z"
             },
             {
               "$type": "Document",
@@ -637,8 +615,7 @@
               "RelativeToolTip": "Movies.web\\Views\\Movies\\Create.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAMwBUAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-30T11:25:17.304Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T11:25:17.304Z"
             },
             {
               "$type": "Document",
@@ -650,8 +627,7 @@
               "RelativeToolTip": "Movies.web\\Views\\_ViewStart.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-30T13:38:26.743Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T13:38:26.743Z"
             },
             {
               "$type": "Document",
@@ -663,8 +639,7 @@
               "RelativeToolTip": "Movies.web\\Controllers\\HomeController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T16:41:23.034Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-29T16:41:23.034Z"
             },
             {
               "$type": "Document",
@@ -676,8 +651,7 @@
               "RelativeToolTip": "Movies.web\\Views\\_ViewImports.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-30T12:02:30.871Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T12:02:30.871Z"
             },
             {
               "$type": "Document",
@@ -689,8 +663,7 @@
               "RelativeToolTip": "Movies.web\\ViewModels\\MovieListItemVm.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T11:13:08.363Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T11:13:08.363Z"
             },
             {
               "$type": "Document",
@@ -702,8 +675,7 @@
               "RelativeToolTip": "Movies.web\\ViewModels\\MovieDetailsVm.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T11:13:51.383Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T11:13:51.383Z"
             },
             {
               "$type": "Document",
@@ -715,8 +687,7 @@
               "RelativeToolTip": "Movies.Domain\\DomainModels\\Movie.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T16:06:00.29Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-29T16:06:00.29Z"
             },
             {
               "$type": "Document",
@@ -728,8 +699,7 @@
               "RelativeToolTip": "Service\\Implementation\\GenreService.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAACIAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T10:38:41.675Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T10:38:41.675Z"
             },
             {
               "$type": "Document",
@@ -741,8 +711,7 @@
               "RelativeToolTip": "Service\\Implementation\\MailKitEmailSender.cs",
               "ViewState": "AgIAABEAAAAAAAAAAAAUwDwAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T17:24:04.096Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-29T17:24:04.096Z"
             },
             {
               "$type": "Document",
@@ -754,8 +723,7 @@
               "RelativeToolTip": "Movies.Domain\\DomainModels\\Favorite.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T16:05:42.77Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-29T16:05:42.77Z"
             },
             {
               "$type": "Document",
@@ -767,8 +735,7 @@
               "RelativeToolTip": "Movies.Domain\\Indentity\\MoviesIdentityUser.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T16:31:25.531Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-29T16:31:25.531Z"
             },
             {
               "$type": "Document",
@@ -780,8 +747,7 @@
               "RelativeToolTip": "Movies.Domain\\DomainModels\\Review.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T16:06:12.988Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-29T16:06:12.988Z"
             },
             {
               "$type": "Document",
@@ -793,8 +759,7 @@
               "RelativeToolTip": "Movies.Repository\\ApplicationDbContext.cs",
               "ViewState": "AgIAAB8AAAAAAAAAAADwvzgAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T16:00:29.752Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-29T16:00:29.752Z"
             },
             {
               "$type": "Document",
@@ -806,8 +771,7 @@
               "RelativeToolTip": "Service\\Implementation\\MovieService.cs",
               "ViewState": "AgIAAD8AAAAAAAAAAAAowD0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T10:36:01.338Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T10:36:01.338Z"
             },
             {
               "$type": "Document",
@@ -819,8 +783,7 @@
               "RelativeToolTip": "Movies.web\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-30T12:24:16.305Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T12:24:16.305Z"
             },
             {
               "$type": "Document",
@@ -832,8 +795,7 @@
               "RelativeToolTip": "Movies.web\\ScaffoldingReadMe.txt",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2026-01-30T12:17:56.17Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T12:17:56.17Z"
             },
             {
               "$type": "Document",
@@ -845,8 +807,7 @@
               "RelativeToolTip": "Movies.web\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-30T12:12:48.081Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T12:12:48.081Z"
             },
             {
               "$type": "Document",
@@ -858,8 +819,7 @@
               "RelativeToolTip": "Movies.web\\ViewModels\\EditReviewVm.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T11:18:46.469Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T11:18:46.469Z"
             },
             {
               "$type": "Document",
